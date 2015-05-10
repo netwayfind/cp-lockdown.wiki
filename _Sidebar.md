@@ -1,2 +1,2 @@
-(Home)[[Home]]
-(Another)[[Another]]
+[[Home]]
+[[Another page]]
