@@ -12,13 +12,13 @@
 - \__:___ check Services
 - \__:___ run disk cleanup
 
-# Remote Access
+# Remote access
 - \__:___ disable Remote Assistance and Remote Desktop
 - \__:___ turn on Windows Firewall, check exceptions
 
 # Network resources
 - \__:___ check shared folders
-- \__:___ monitor network connections (e.g. CrowdInspec, netstat, tcpview)
+- \__:___ monitor network connections (e.g. CrowdInspect, netstat, tcpview)
 
 # Policies
 - \__:___ password policy
